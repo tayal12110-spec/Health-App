@@ -1,0 +1,7 @@
+{
+  "name": "HealthHub - Care Before Cure",
+  "description": "A comprehensive personal health management application featuring self-health assessments, vital tracking, and health records management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
